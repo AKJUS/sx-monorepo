@@ -33,7 +33,7 @@
     "pino": "^9.8.0",
     "pino-pretty": "^13.1.1",
     "starknet": "7.6.4",
-    "zod": "^3.22.4"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/express": "^4.17.5",
